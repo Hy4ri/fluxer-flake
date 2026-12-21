@@ -62,8 +62,8 @@ import ./mkFluxer.nix (args // {
   version = (builtins.fromJSON (builtins.readFile ./version.json)).canary;
   extractDir = "fluxer-canary";
   hashMap = {
-    x86_64-linux = "sha256-6lWkXm1gjQBmk4uZG0m3CfxOLfHgL0Vjd3Tovqxv58k="; # canary-deb-x64
-    aarch64-linux = "sha256-Q3unCAEIrnSoLt4IAAPFBSUIVScDVGFpkH6cIZnKrFw="; # canary-deb-arm64
+    x86_64-linux = "sha256-mcioGpp1uLW8YRCHDlHOEy1Cm4HkOEj8cS5FLHMdI4I="; # canary-deb-x64
+    aarch64-linux = "sha256-+70A7P2xskuRbFYVAtGWSnfWNl4YKAR3lHE+a1ULPII="; # canary-deb-arm64
   };
   extraRuntimeLibs = [ hunspell libfido2 ];
 })
