@@ -60,7 +60,7 @@ import ./mkFluxer.nix (args // {
   version = (builtins.fromJSON (builtins.readFile ./version.json)).stable;
   extractDir = "Fluxer";
   hashMap = {
-    x86_64-linux = "sha256-YPk0qQTV7GmiGK0904QSaLhZe40pLklR5ZQziI6fzl4="; # deb-x64
-    aarch64-linux = "sha256-dsfAcwoZbc4GgTsm5NDlyuE9+30wrYzNjvZEqRAKh1g="; # deb-arm64
+    x86_64-linux = "sha256-hMUO5A/3iaq/NPL3LEaDVqhxsA9WRtEJfGfddP1oc9c="; # deb-x64
+    aarch64-linux = "sha256-EZYWs43w7rpzfyph6JjucpfWKiVYqW3/Quq1JwJ9xAk="; # deb-arm64
   };
 })
